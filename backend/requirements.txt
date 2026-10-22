@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+httpx
+pydantic
+Pillow
+google-generativeai
+supabase
+cloudinary
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==4.0.1

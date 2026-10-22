@@ -1,0 +1,29 @@
+﻿# Python
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+
+# Environment secrets
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Logs
+backend/*.log
+
+# Runtime data — review before publishing
+backend/uploads/
+backend/processed/
+
+# Node.js and Expo
+mobile/node_modules/
+mobile/.expo/
+mobile/.expo-shared/
+
+# Local AI coding configuration
+mobile/.claude/
+
+# Private keys
+*.pem
+*.key
